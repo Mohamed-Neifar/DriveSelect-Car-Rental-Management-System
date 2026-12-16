@@ -15,7 +15,7 @@
 
 ## 📋 Overview
 
-**Drive Select (CRMS-2026)** is an end-to-end vehicle rental management desktop solution engineered to streamline daily rental agency operations—from customer onboarding and real-time fleet availability tracking to reservation scheduling, vehicle return check-ins, maintenance logging, and financial transaction auditing.
+**Drive Select (CRMS-2026)** is an end-to-end vehicle rental management desktop solution engineered to streamline daily rental agency operations from customer onboarding and real-time fleet availability tracking to reservation scheduling, vehicle return check-ins, maintenance logging, and financial transaction auditing.
 
 Developed by **Mohamed Neifar**, this project transforms manual rental workflows into an automated, error-free desktop platform with strict data validation, culture-safe financial calculations, and a cohesive modern UI.
 
@@ -27,7 +27,7 @@ The solution enforces a clean separation of concerns using a **3-Tier Architectu
 
 ```mermaid
 graph TD
-    subgraph Presentation_Layer [Presentation Layer — WinForms UI]
+    subgraph Presentation_Layer [Presentation Layer : WinForms UI]
         UI[frmMain / Dashboard]
         UI_Cust[Customer Management]
         UI_Veh[Fleet & Maintenance Forms]
@@ -35,7 +35,7 @@ graph TD
         UI_Tran[Payment Transaction Log]
     end
 
-    subgraph Business_Logic_Layer [Business Logic Layer — BL]
+    subgraph Business_Logic_Layer [Business Logic Layer : BL]
         BL_Cust[clsCustomer]
         BL_Veh[clsVehicle]
         BL_Rent[clsBooking & clsReturn]
@@ -43,7 +43,7 @@ graph TD
         BL_Maint[clsMaintenance]
     end
 
-    subgraph Data_Access_Layer [Data Access Layer — DAL]
+    subgraph Data_Access_Layer [Data Access Layer : DAL]
         DAL_Settings[clsDataAccessSettings]
         DAL_Cust[clsCustomerDataAccess]
         DAL_Veh[clsVehicleDataAccess]
