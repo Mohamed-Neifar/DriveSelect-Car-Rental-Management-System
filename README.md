@@ -127,7 +127,7 @@ The SQL Server database (`Car_Rental`) is structured around normalized tables an
 ## 🚀 Getting Started
 
 ### Prerequisites
-* **Visual Studio 2022** or **JetBrains Rider** with **.NET Framework 4.7.2 / 4.8** SDK
+* **Visual Studio 2022** or **JetBrains Rider** with **.NET Framework 10** SDK
 * **Microsoft SQL Server** (Express or Developer Edition)
 * **SQL Server Management Studio (SSMS)**
 
