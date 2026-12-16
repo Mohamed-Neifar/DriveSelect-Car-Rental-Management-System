@@ -1,7 +1,6 @@
 <div align="center">
-  <img src="assets/banner.png" alt="Drive Select - Car Rental Management System" width="100%" />
 
-  # 🚗 Drive Select — Car Rental Management System (CRMS-2026)
+  # 🚗 Drive Select : Car Rental Management System (CRMS-2026)
 
   **A modern, enterprise-grade C# Windows Forms Car Rental Management System built with a strict 3-Tier Architecture, ADO.NET, and Microsoft SQL Server.**
 
