@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DataAccessLayer", "DataAccessLayer\DataAccessLayer.csproj", "{4D742B49-26D5-4E3E-A0F8-C761EC7970D3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BusinessLayer", "BusinessLayer\BusinessLayer.csproj", "{92377685-A1C1-4BD3-B983-4B21FE7B3E5F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CarRental", "CarRental\CarRental.csproj", "{1DB45C14-C9DD-4219-A447-EF1C11E4053B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4D742B49-26D5-4E3E-A0F8-C761EC7970D3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4D742B49-26D5-4E3E-A0F8-C761EC7970D3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4D742B49-26D5-4E3E-A0F8-C761EC7970D3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4D742B49-26D5-4E3E-A0F8-C761EC7970D3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{92377685-A1C1-4BD3-B983-4B21FE7B3E5F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{92377685-A1C1-4BD3-B983-4B21FE7B3E5F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{92377685-A1C1-4BD3-B983-4B21FE7B3E5F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{92377685-A1C1-4BD3-B983-4B21FE7B3E5F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1DB45C14-C9DD-4219-A447-EF1C11E4053B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1DB45C14-C9DD-4219-A447-EF1C11E4053B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1DB45C14-C9DD-4219-A447-EF1C11E4053B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1DB45C14-C9DD-4219-A447-EF1C11E4053B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

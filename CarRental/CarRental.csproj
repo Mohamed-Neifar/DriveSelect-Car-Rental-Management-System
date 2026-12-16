@@ -1,0 +1,135 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <OutputType>WinExe</OutputType>
+        <TargetFramework>net10.0-windows</TargetFramework>
+        <Nullable>enable</Nullable>
+        <UseWindowsForms>true</UseWindowsForms>
+        <ImplicitUsings>enable</ImplicitUsings>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\BusinessLayer\BusinessLayer.csproj" />
+      <ProjectReference Include="..\DataAccessLayer\DataAccessLayer.csproj" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <Compile Update="Booking\frmListBooking.cs">
+        <SubType>Form</SubType>
+      </Compile>
+      <Compile Update="Booking\frmAddBooking.cs">
+        <SubType>Form</SubType>
+      </Compile>
+      <Compile Update="Customers\frmAddEditCustomer.cs">
+        <SubType>Form</SubType>
+      </Compile>
+      <Compile Update="Customers\frmListCustomers.cs">
+        <SubType>Form</SubType>
+      </Compile>
+      <Compile Update="Maintenance\frmListMaintenance.cs">
+        <SubType>Form</SubType>
+      </Compile>
+      <Compile Update="Maintenance\frmMaintenance.cs">
+        <SubType>Form</SubType>
+      </Compile>
+      <Compile Update="Maintenance\frmMaintenanceHistory.cs">
+        <SubType>Form</SubType>
+      </Compile>
+      <Compile Update="Return\frmReturnVehicle.cs">
+        <SubType>Form</SubType>
+      </Compile>
+      <Compile Update="Return\frmListReturns.cs">
+        <SubType>Form</SubType>
+      </Compile>
+      <Compile Update="Transaction\frmTransaction.cs">
+        <SubType>Form</SubType>
+      </Compile>
+      <Compile Update="Transaction\frmListTransactions.cs">
+        <SubType>Form</SubType>
+      </Compile>
+      <Compile Update="Vehicles\frmVehicleDetails.cs">
+        <SubType>Form</SubType>
+      </Compile>
+      <Compile Update="Vehicles\frmAddEditVehicle.cs">
+        <SubType>Form</SubType>
+      </Compile>
+      <Compile Update="Vehicles\frmListVehicles.cs">
+        <SubType>Form</SubType>
+      </Compile>
+      <Compile Update="frmMain.cs">
+        <SubType>Form</SubType>
+      </Compile>
+    </ItemGroup>
+
+    <ItemGroup>
+      <EmbeddedResource Update="Booking\frmAddBooking.resx">
+        <Generator>ResXFileCodeGenerator</Generator>
+        <LastGenOutput>frmAddBooking.Designer.cs</LastGenOutput>
+      </EmbeddedResource>
+      <EmbeddedResource Update="Booking\frmListBooking.resx">
+        <Generator>ResXFileCodeGenerator</Generator>
+        <LastGenOutput>frmListBooking.Designer.cs</LastGenOutput>
+      </EmbeddedResource>
+      <EmbeddedResource Update="Customers\frmAddEditCustomer.resx">
+        <Generator>ResXFileCodeGenerator</Generator>
+        <LastGenOutput>frmAddEditCustomer.Designer.cs</LastGenOutput>
+      </EmbeddedResource>
+      <EmbeddedResource Update="Customers\frmListCustomers.resx">
+        <Generator>ResXFileCodeGenerator</Generator>
+        <LastGenOutput>frmListCustomers.Designer.cs</LastGenOutput>
+      </EmbeddedResource>
+      <EmbeddedResource Update="Maintenance\frmListMaintenance.resx">
+        <Generator>ResXFileCodeGenerator</Generator>
+        <LastGenOutput>frmListMaintenance.Designer.cs</LastGenOutput>
+      </EmbeddedResource>
+      <EmbeddedResource Update="Maintenance\frmMaintenance.resx">
+        <Generator>ResXFileCodeGenerator</Generator>
+        <LastGenOutput>frmMaintenance.Designer.cs</LastGenOutput>
+      </EmbeddedResource>
+      <EmbeddedResource Update="Maintenance\frmMaintenanceHistory.resx">
+        <Generator>ResXFileCodeGenerator</Generator>
+        <LastGenOutput>frmMaintenanceHistory.Designer.cs</LastGenOutput>
+      </EmbeddedResource>
+      <EmbeddedResource Update="Return\frmReturnVehicle.resx">
+        <Generator>ResXFileCodeGenerator</Generator>
+        <LastGenOutput>frmReturnVehicle.Designer.cs</LastGenOutput>
+      </EmbeddedResource>
+      <EmbeddedResource Update="Return\frmListReturns.resx">
+        <Generator>ResXFileCodeGenerator</Generator>
+        <LastGenOutput>frmListReturns.Designer.cs</LastGenOutput>
+      </EmbeddedResource>
+      <EmbeddedResource Update="Transaction\frmTransaction.resx">
+        <Generator>ResXFileCodeGenerator</Generator>
+        <LastGenOutput>frmTransaction.Designer.cs</LastGenOutput>
+      </EmbeddedResource>
+      <EmbeddedResource Update="Transaction\frmListTransactions.resx">
+        <Generator>ResXFileCodeGenerator</Generator>
+        <LastGenOutput>frmListTransactions.Designer.cs</LastGenOutput>
+      </EmbeddedResource>
+      <EmbeddedResource Update="Vehicles\frmVehicleDetails.resx">
+        <Generator>ResXFileCodeGenerator</Generator>
+        <LastGenOutput>frmVehicleDetails.Designer.cs</LastGenOutput>
+      </EmbeddedResource>
+      <EmbeddedResource Update="Vehicles\frmAddEditVehicle.resx">
+        <Generator>ResXFileCodeGenerator</Generator>
+        <LastGenOutput>frmAddEditVehicle.Designer.cs</LastGenOutput>
+      </EmbeddedResource>
+      <EmbeddedResource Update="Vehicles\frmListVehicles.resx">
+        <Generator>ResXFileCodeGenerator</Generator>
+        <LastGenOutput>frmListVehicles.Designer.cs</LastGenOutput>
+      </EmbeddedResource>
+      <EmbeddedResource Update="Properties\Resources.resx">
+        <Generator>ResXFileCodeGenerator</Generator>
+        <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      </EmbeddedResource>
+      <EmbeddedResource Update="frmLogin.resx">
+        <Generator>ResXFileCodeGenerator</Generator>
+        <LastGenOutput>frmLogin.Designer.cs</LastGenOutput>
+      </EmbeddedResource>
+      <EmbeddedResource Update="frmMain.resx">
+        <Generator>ResXFileCodeGenerator</Generator>
+        <LastGenOutput>frmMain.Designer.cs</LastGenOutput>
+      </EmbeddedResource>
+    </ItemGroup>
+
+</Project>
