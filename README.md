@@ -5,7 +5,7 @@
   **A modern, enterprise-grade C# Windows Forms Car Rental Management System built with a strict 3-Tier Architecture, ADO.NET, and Microsoft SQL Server.**
 
   [![C#](https://img.shields.io/badge/Language-C%23-2563EB.svg?style=for-the-badge&logo=c-sharp)](https://docs.microsoft.com/en-us/dotnet/csharp/)
-  [![.NET Framework](https://img.shields.io/badge/Framework-.NET%20Framework%204.7.2+-5B21B6.svg?style=for-the-badge&logo=.net)](https://dotnet.microsoft.com/)
+  [![.NET Framework](https://img.shields.io/badge/Framework-.NET%20Framework%2010+-5B21B6.svg?style=for-the-badge&logo=.net)](https://dotnet.microsoft.com/)
   [![SQL Server](https://img.shields.io/badge/Database-MS%20SQL%20Server-DC2626.svg?style=for-the-badge&logo=microsoft-sql-server)](https://www.microsoft.com/en-us/sql-server/)
   [![Architecture](https://img.shields.io/badge/Architecture-3--Tier%20(UI%20%7C%20BL%20%7C%20DAL)-0D9488.svg?style=for-the-badge)](#%EF%B8%8F-system-architecture)
   [![UI Design](https://img.shields.io/badge/UI%20Design-Drive%20Select%20Slate--Blue-0F172A.svg?style=for-the-badge)](#-uiux-design-system)
